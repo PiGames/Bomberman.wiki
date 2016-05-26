@@ -8,7 +8,7 @@ Pełna definicja klasy znajduje się [tutaj](../tree/master/Bomberman/Animator.h
 Nazwa | Zwracany typ | Opis
 --- | :---: | :---
 TextureAtlas() | none | Konstruktor ustawiający podstawowe parametry na domyślne (**count**=0)
-LoadFromFile(path) bool | Wczytuje teksturę z pliku, zwraca **true** jeżeli zakończone powodzeniem
+LoadFromFile(path) | bool | Wczytuje teksturę z pliku, zwraca **true** jeżeli zakończone powodzeniem
 TrimByGrid(width, height) | bool | *Width* oraz *Height* to szerokość pojedynczej tekstury w pikselach. Dzieli jedną teksturę na atlas tekstur, **true** jeżeli jest to możliwe.
 GetCount() | size_t | Zwraca ilość tekstur w atlasie
 GetCellSizeX() | size_t | Zwraca szerokość pojedynczej tekstury
