@@ -2,7 +2,7 @@
 Klasa służąca do zarządzania głównie multiteksturami (atlasami tekstur), jednak sprawdza się także w przypadku pojedynczych tekstur
 i jest zalecana także w takiej konfiguracji (samodzielne *sf::Texture* nie będzie wspierane przez klasę *ResourceManager*).
 
-Pełna definicja klasy znajduje się [tutaj](../tree/master/Bomberman/Animator.h).
+Pełna definicja klasy znajduje się [tutaj](../tree/master/Bomberman/TextureAtlas.h).
 
 ##Dostępne metody
 Nazwa | Zwracany typ | Opis
